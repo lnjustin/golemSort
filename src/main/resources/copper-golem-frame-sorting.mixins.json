@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "lnjustin.golemsort.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"CopperGolemBrainMixin",
+		"MoveItemsTaskMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

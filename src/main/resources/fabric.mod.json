@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "copper-golem-frame-sorting",
+	"version": "${version}",
+	"name": "Smart Copper Golems",
+	"description": "Server-side Copper Golem item transport that sorts storage by item frames and uses unframed fallback chests.",
+	"authors": [
+		"lnjustin"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/copper-golem-frame-sorting/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"lnjustin.golemsort.CopperGolemFrameSorting"
+		]
+	},
+	"mixins": [
+		"copper-golem-frame-sorting.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
